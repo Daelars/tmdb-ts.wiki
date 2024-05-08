@@ -6,11 +6,10 @@ The **TMDB Typescript Wrapper** is a powerful and versatile library designed to 
 
 1. **Installation:**
    - Ensure Node.js and npm are installed.
-   - Clone the repository and install dependencies:
+   - How to add to project
      ```bash
-     git clone https://github.com/blakejoy/tmdb-ts.git
-     cd tmdb-ts
-     npm install
+     npm I tmdb-ts
+   
      ```
 
 2. **Configuration:**
@@ -19,18 +18,6 @@ The **TMDB Typescript Wrapper** is a powerful and versatile library designed to 
      ```plaintext
      TMDB_API_KEY='your_api_key'
      ```
-
-3. **Build and Run:**
-   - Compile TypeScript to JavaScript:
-     ```bash
-     npm run compile
-     ```
-   - For local development and testing:
-     ```bash
-     npm run format  # Format code
-     npm run lint    # Lint code
-     ```
-
 ### Usage: Accessing TMDB API
 
 To use this wrapper, you first need to instantiate the class with your API token:
